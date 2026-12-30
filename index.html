@@ -2641,5 +2641,231 @@
         buildApp();
         initWordTTSAndTooltip();
     </script>
+    <script>
+// ================================================================
+//  DATA: LECTURE 8 — PROBLEM SOLVING
+// ================================================================
+const problemSolvingData = {
+    titleEn: 'Lecture 8',
+    titleAr: 'المحاضرة الثامنة',
+    titleNameEn: 'Problem Solving',
+    titleNameAr: 'حل المشكلات',
+    slides: [
+        {
+            title: 'Chapter Outline & Definition · محتويات الفصل والتعريف',
+            cards: [
+                card('Chapter Outline · محتويات الفصل', [
+                    { en: '1- Definition', ar: '1- التعريف' },
+                    { en: '2- Steps of problems solving', ar: '2- خطوات حل المشكلات' },
+                    { en: '3- Barriers for effective problems solving', ar: '3- معوقات حل المشكلات الفعّال' },
+                    { en: '4- Disorders of thinking', ar: '4- اضطرابات التفكير' }
+                ], 'محتويات الفصل:'),
+                card('1- Definition · التعريف', [
+                    { en: 'It is an <span class="highlight-text">active process to resolve a problem</span>. It is a type of <span class="highlight-text">purposive thinking</span> and one of the <span class="highlight-text">highest cognitive processes</span>.', ar: 'هي <span class="highlight-text">عملية نشطة لحل مشكلة ما</span>. وهي نوع من <span class="highlight-text">التفكير الهادف</span> وواحدة من <span class="highlight-text">أعلى العمليات المعرفية</span>.' }
+                ], '١- التعريف:')
+            ]
+        },
+        {
+            title: 'Steps of Problems Solving (1-3) · خطوات حل المشكلات',
+            cards: [
+                card('2- Steps of problems solving (1 - 2) · خطوات حل المشكلات', [
+                    { en: '1- <span class="highlight-text">Initiation state:</span> Recognition of the problem and definition of the goal.', ar: '1- <span class="highlight-text">مرحلة البدء:</span> التعرف على المشكلة وتحديد الهدف.' },
+                    { en: '2- <span class="highlight-text">State of information gathering:</span> Gathering guiding ideas and information and finding the relevance of the gathered information to the problem.', ar: '2- <span class="highlight-text">مرحلة جمع المعلومات:</span> جمع الأفكار التوجيهية والمعلومات وإيجاد مدى ارتباط المعلومات المجمعة بالمشكلة.' }
+                ], '٢- خطوات حل المشكلات (١ - ٢):'),
+                card('3- Solving state · مرحلة الحل', [
+                    { en: '* <span class="highlight-text">Using tools of thinking.</span>', ar: '* <span class="highlight-text">استخدام أدوات التفكير.</span>' },
+                    { en: '* <span class="highlight-text">Putting different alternative solution.</span>', ar: '* <span class="highlight-text">وضع حلول بديلة مختلفة.</span>' },
+                    { en: '* <span class="highlight-text">Elimination of the non-essential information</span> and the irrelevant solution.', ar: '* <span class="highlight-text">استبعاد المعلومات غير الأساسية</span> والحلول غير ذات الصلة.' },
+                    { en: '* <span class="highlight-text">Revising previously similar solved problems.</span>', ar: '* <span class="highlight-text">مراجعة مشكلات مشابهة تم حلها مسبقاً.</span>' },
+                    { en: '* <span class="highlight-text">Using strategies for solving the problems.</span>', ar: '* <span class="highlight-text">استخدام استراتيجيات لحل المشكلات.</span>' }
+                ], '٣- مرحلة الحل:')
+            ]
+        },
+        {
+            title: 'Types of Strategies & Evaluation State · أنواع الاستراتيجيات ومرحلة التقييم',
+            cards: [
+                card('Types of strategies · أنواع الاستراتيجيات', [
+                    { en: '1- <span class="highlight-text">Algorithms:</span> Systematic exploring and evaluating all possible solution one by one until the correct one is found. It is time consuming but lead to a sure solution.', ar: '1- <span class="highlight-text">الخوارزميات:</span> الاستكشاف والتقييم المنهجي لجميع الحلول الممكنة واحداً تلو الآخر حتى يتم إيجاد الحل الصحيح. وهي تستغرق وقتاً لكنها تؤدي إلى حل أكيد.' },
+                    { en: '2- <span class="highlight-text">Heuristics:</span> A more economical technique for generating possible solution to a problem by putting probabilities and testing them.', ar: '2- <span class="highlight-text">الاستدلالات (طرق الاختصار الذهني):</span> أسلوب أكثر توفيراً للوقت والجهد لتوليد حل ممكن للمشكلة من خلال وضع احتمالات واختبارها.' },
+                    { en: '3- <span class="highlight-text">Reduction or patristic strategy:</span> Division of the problem into small more manageable sub-problems.', ar: '3- <span class="highlight-text">استراتيجية الاختزال أو التجزئة:</span> تقسيم المشكلة إلى مشكلات فرعية صغيرة يسهل التعامل معها.' },
+                    { en: '4- <span class="highlight-text">Finding analogue:</span> Recognizing the similarities between current problem and previous problems.', ar: '4- <span class="highlight-text">إيجاد التشابه (القياس):</span> التعرف على أوجه التشابه بين المشكلة الحالية والمشكلات السابقة.' }
+                ], 'أنواع الاستراتيجيات:'),
+                card('4- Evaluation state · مرحلة التقييم', [
+                    { en: '* <span class="highlight-text">Assessment of the results.</span>', ar: '* <span class="highlight-text">تقييم النتائج.</span>' },
+                    { en: '* <span class="highlight-text">Self-criticism.</span>', ar: '* <span class="highlight-text">النقد الذاتي.</span>' },
+                    { en: '* <span class="highlight-text">We should be flexible and unbiased.</span>', ar: '* <span class="highlight-text">يجب أن نكون مرنين وغير متحيزين.</span>' }
+                ], '٤- مرحلة التقييم:')
+            ]
+        },
+        {
+            title: 'Barriers for Effective Problems Solving · معوقات حل المشكلات الفعّال',
+            cards: [
+                card('4- Barriers for effective problems solving · معوقات حل المشكلات الفعّال', [
+                    { en: '1- <span class="highlight-text">Goal indefinite and ambiguous.</span>', ar: '1- <span class="highlight-text">أن يكون الهدف غير محدد وغامضاً.</span>' },
+                    { en: '2- <span class="highlight-text">Knowledge insufficient and irrelevant.</span>', ar: '2- <span class="highlight-text">أن تكون المعرفة غير كافية وغير ذات صلة.</span>' },
+                    { en: '3- <span class="highlight-text">Mental set:</span><br>• Distractibility or inattention.<br>• Lack of motivation and persistence.<br>• Failure to retrieve memory.<br>• Inability to control emotional factors.', ar: '3- <span class="highlight-text">التهيؤ الذهني (الجمود العقلي):</span><br>• التشتت أو عدم الانتباه.<br>• نقص الدافعية والمثابرة.<br>• الفشل في استرجاع الذاكرة.<br>• عدم القدرة على التحكم في العوامل الانفعالية.' },
+                    { en: '4- <span class="highlight-text">Attitude:</span> inflexibility and inability to find alternative solution.', ar: '4- <span class="highlight-text">الاتجاه (الموقف):</span> عدم المرونة وعدم القدرة على إيجاد حل بديل.' },
+                    { en: '5- <span class="highlight-text">Strategies used are incorrect.</span>', ar: '5- <span class="highlight-text">الاستراتيجيات المستخدمة غير صحيحة.</span>' },
+                    { en: '6- <span class="highlight-text">Tools of thinking are insufficient</span> or using unclear concepts.', ar: '6- <span class="highlight-text">أدوات التفكير غير كافية</span> أو استخدام مفاهيم غير واضحة.' }
+                ], 'معوقات حل المشكلات الفعّال:')
+            ]
+        },
+        {
+            title: 'Disorders of Thinking (1): Content & Types of Delusions · اضطرابات محتوى التفكير والضلالات',
+            cards: [
+                card('5- Disorders of thinking: 1- Disorders of the content of thinking · اضطرابات محتوى التفكير', [
+                    { en: 'a. <span class="highlight-text">Preoccupation</span> with obsessions, fears, suicidal thoughts etc.', ar: 'أ. <span class="highlight-text">الانشغال الذهني</span> بالوساوس والمخاوف والأفكار الانتحارية وغيرها.' },
+                    { en: 'b. <span class="highlight-text">Overvalued ideas:</span> extreme preoccupation with unreasonable idea which determine the entire subject\'s behavior.', ar: 'ب. <span class="highlight-text">الأفكار المبالغ في قيمتها:</span> انشغال شديد بفكرة غير معقولة تحدد سلوك الشخص بالكامل.' },
+                    { en: 'c. <span class="highlight-text">Delusion:</span> false fixed belief based on incorrect inference about external reality, not amenable to discussion, not consistent with the patient\'s intelligence, education and cultural background.', ar: 'ج. <span class="highlight-text">الضلالة (الوهام):</span> اعتقاد خاطئ ثابت قائم على استنتاج غير صحيح عن الواقع الخارجي، غير قابل للنقاش، ولا يتسق مع ذكاء المريض وتعليمه وخلفيته الثقافية.' }
+                ], '١- اضطرابات محتوى التفكير:'),
+                card('Types of delusions: I- Delusions in schizophrenic patients · الضلالات في مرضى الفصام', [
+                    { en: '<span class="highlight-text">Bizarre delusions:</span> strange false belief e.g. invaders from space have implanted electrodes in person\'s brain.', ar: '<span class="highlight-text">ضلالات غريبة (شاذة):</span> اعتقاد خاطئ غريب مثل أن غزاة من الفضاء زرعوا أقطاباً كهربائية في دماغ الشخص.' },
+                    { en: '<span class="highlight-text">Persecutory delusions:</span> e.g. patient believes that he is being harassed or persecuted or cheated.', ar: '<span class="highlight-text">ضلالات الاضطهاد:</span> مثلاً يعتقد المريض أنه يتعرض للمضايقة أو الاضطهاد أو الخداع.' },
+                    { en: '<span class="highlight-text">Delusion of reference:</span> e.g. patient believes that others refer to him.', ar: '<span class="highlight-text">ضلالة الإشارة:</span> مثلاً يعتقد المريض أن الآخرين يشيرون إليه أو يقصدونه.' },
+                    { en: '<span class="highlight-text">Delusion of infidelity:</span> patient believes that his partner is unfaithful.', ar: '<span class="highlight-text">ضلالة الخيانة:</span> يعتقد المريض أن شريك حياته غير مخلص (يخونه).' }
+                ], 'أولاً- الضلالات في مرضى الفصام:'),
+                card('II- Delusion in depressed patients · الضلالات في مرضى الاكتئاب', [
+                    { en: '<span class="highlight-text">Delusion of nihilism:</span> patient believes that part of or all his body does not exists.', ar: '<span class="highlight-text">ضلالة العدمية:</span> يعتقد المريض أن جزءاً من جسده أو جسده كله غير موجود.' },
+                    { en: '<span class="highlight-text">Delusion of hypochondriasis:</span> patient believes that he has a serious illness in spite of reassurance.', ar: '<span class="highlight-text">ضلالة توهم المرض:</span> يعتقد المريض أنه مصاب بمرض خطير رغم طمأنته.' },
+                    { en: '<span class="highlight-text">Somatic delusion:</span> delusion concerning body functions.', ar: '<span class="highlight-text">الضلالة الجسدية:</span> ضلالة تتعلق بوظائف الجسم.' }
+                ], 'ثانياً- الضلالات في مرضى الاكتئاب:'),
+                card('III- Delusions in manic patients · الضلالات في مرضى الهوس', [
+                    { en: '<span class="highlight-text">Delusions of grandiosity:</span> the patient believes that he is important and powerful.', ar: '<span class="highlight-text">ضلالات العظمة:</span> يعتقد المريض أنه شخص مهم وذو قوة ونفوذ.' }
+                ], 'ثالثاً- الضلالات في مرضى الهوس:')
+            ]
+        },
+        {
+            title: 'Disorders of Thinking (2-4): Control, Form & Stream · اضطرابات التحكم والشكل ومجرى التفكير',
+            cards: [
+                card('2- Disorders of the control of thinking · اضطرابات التحكم في التفكير', [
+                    { en: 'a. <span class="highlight-text">Thought reading:</span> The patient\'s thoughts are being known by others.', ar: 'أ. <span class="highlight-text">قراءة الأفكار:</span> يعتقد المريض أن أفكاره معروفة للآخرين.' },
+                    { en: 'b. <span class="highlight-text">Though insertion:</span> The patient\'s thoughts are being implanted in the patient\'s mind.', ar: 'ب. <span class="highlight-text">زرع (إدخال) الأفكار:</span> يتم زرع أفكار غريبة داخل عقل المريض.' },
+                    { en: 'c. <span class="highlight-text">Though broadcasting:</span> The patient\'s thoughts are being broadcasted.', ar: 'ج. <span class="highlight-text">إذاعة (بث) الأفكار:</span> يتم بث أفكار المريض وإذاعتها للآخرين.' },
+                    { en: 'd. <span class="highlight-text">Though withdrawal:</span> The patient\'s thoughts are being removed from the patients mind by an external force.', ar: 'د. <span class="highlight-text">سحب الأفكار:</span> يتم سحب وإزالة أفكار المريض من عقله بواسطة قوة خارجية.' }
+                ], '٢- اضطرابات التحكم في التفكير:'),
+                card('3- Disorders of the form of thinking · اضطرابات شكل التفكير', [
+                    { en: 'a. <span class="highlight-text">Lack of association and incoherent thinking.</span>', ar: 'أ. <span class="highlight-text">فقدان الترابط والتفكير غير المتماسك.</span>' },
+                    { en: 'b. <span class="highlight-text">Poverty of the content of thinking and vagueness.</span>', ar: 'ب. <span class="highlight-text">فقر محتوى التفكير والغموض.</span>' }
+                ], '٣- اضطرابات شكل التفكير:'),
+                card('4- Disorders of the stream of thinking · اضطرابات مجرى التفكير', [
+                    { en: 'a. <span class="highlight-text">Fast thinking with flight in ideas</span> as in mania.', ar: 'أ. <span class="highlight-text">التفكير السريع مع تطاير الأفكار</span> كما في الهوس.' },
+                    { en: 'b. <span class="highlight-text">Slow retarded thinking</span> as in depression.', ar: 'ب. <span class="highlight-text">التفكير البطيء المتأخر</span> كما في الاكتئاب.' },
+                    { en: 'c. <span class="highlight-text">Thought block</span> as in schizophrenia.', ar: 'ج. <span class="highlight-text">توقف (انسداد) التفكير</span> كما في الفصام.' }
+                ], '٤- اضطرابات مجرى التفكير:')
+            ]
+        }
+    ]
+};
+
+// إضافة المحاضرة الثامنة للتطبيق دون التأثير على المحاضرات السابقة أو تكرار مستمعات النطق
+(function appendLecture8() {
+    const secId = 'problemSolving';
+    slidesData[secId] = problemSolvingData;
+    if (!sectionOrder.includes(secId)) sectionOrder.push(secId);
+
+    const sec = slidesData[secId];
+    const tabsContainer = document.getElementById('tabsContainer');
+    const sectionsContainer = document.getElementById('sectionsContainer');
+    if (!sec || !tabsContainer || !sectionsContainer) return;
+
+    const tab = document.createElement('button');
+    tab.className = 'tab-btn';
+    tab.dataset.section = secId;
+    tab.innerHTML = `
+        <span class="en">${sec.titleEn}</span>
+        <span class="en-sub">${sec.titleNameEn}</span>
+        <span class="ar">${sec.titleAr}</span>
+        <span class="ar-sub">${sec.titleNameAr}</span>
+    `;
+    tab.onclick = () => switchTab(secId, tab);
+    tabsContainer.appendChild(tab);
+
+    const cardEl = document.createElement('div');
+    cardEl.className = 'card';
+    cardEl.id = `section-${secId}`;
+
+    const slidesHTML = sec.slides.map(s => renderSlideContent(s)).join('');
+    const totalSlides = sec.slides.length;
+    const chipsHTML = sec.slides.map((s, idx) => {
+        const shortTitle = s.title.split('·')[0].trim();
+        return `<button type="button" class="topic-chip${idx === 0 ? ' active' : ''}" data-idx="${idx}">${idx + 1}. ${shortTitle}</button>`;
+    }).join('');
+
+    cardEl.innerHTML = `
+        <h2>
+            <span class="lec-num">${sec.titleEn}</span>
+            <span class="lec-title-en">${sec.titleNameEn}</span>
+            <span class="lec-num-ar">${sec.titleAr}</span>
+            <span class="lec-title-ar">${sec.titleNameAr}</span>
+        </h2>
+        <div class="study-toolbar">
+            <div class="study-actions">
+                <button type="button" class="study-btn pdf-action" onclick="downloadPDF('${secId}')">تحميل PDF</button>
+            </div>
+        </div>
+        <details class="topic-outline" open>
+            <summary>
+                <span>فهرس مواضيع المحاضرة (${totalSlides})</span>
+                <span style="font-size:0.78rem; opacity:0.75;">فتح / إخفاء</span>
+            </summary>
+            <div class="topic-chips">${chipsHTML}</div>
+        </details>
+        <div class="slide-container" id="slideContainer-${secId}">
+            <div class="slide-progress">
+                <span style="font-weight:600;">التقدم</span>
+                <div class="bar"><div class="fill" style="width:0%;"></div></div>
+                <span class="count">1 / ${totalSlides}</span>
+            </div>
+            ${slidesHTML}
+            <div class="slide-nav">
+                <button class="btn-nav prev" onclick="goToSlide('${secId}', 'slideContainer-${secId}', slideState['${secId}'].current - 1)">السابق</button>
+                <button class="btn-nav next primary" onclick="goToSlide('${secId}', 'slideContainer-${secId}', slideState['${secId}'].current + 1)">التالي</button>
+            </div>
+        </div>
+    `;
+    sectionsContainer.appendChild(cardEl);
+
+    cardEl.querySelectorAll('.topic-chip').forEach((chip) => {
+        chip.addEventListener('click', () => {
+            const idx = parseInt(chip.getAttribute('data-idx'), 10);
+            goToSlide(secId, `slideContainer-${secId}`, idx);
+        });
+    });
+
+    initSlideState(secId, totalSlides);
+    renderSlide(secId, `slideContainer-${secId}`);
+
+    // تفعيل تغليف الكلمات الإنجليزية للنطق والترجمة الفورية داخل المحاضرة الثامنة
+    const wordRegex = /([A-Za-z]+(?:['’][A-Za-z]+)?)/g;
+    cardEl.querySelectorAll('.item-en, .en-text').forEach((el) => {
+        if (el.getAttribute('data-tts-wrapped') === '1') return;
+        el.setAttribute('data-tts-wrapped', '1');
+        const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT, null, false);
+        const textNodes = [];
+        let node;
+        while ((node = walker.nextNode())) {
+            if (node.parentElement && node.parentElement.closest('.tts-word, .translate-btn')) continue;
+            if (/[A-Za-z]/.test(node.nodeValue)) textNodes.push(node);
+        }
+        textNodes.forEach((textNode) => {
+            const parts = textNode.nodeValue.split(wordRegex);
+            if (parts.length <= 1) return;
+            const frag = document.createDocumentFragment();
+            parts.forEach((part) => {
+                if (!part) return;
+                if (/^[A-Za-z]+(?:['’][A-Za-z]+)?$/.test(part)) {
+                    const span = document.createElement('span');
+                    span.className = 'tts-word';
+                    span.textContent = part;
+                    frag.appendChild(span);
+                } else {
+                    frag.appendChild(document.createTextNode(part));
+                }
+            });
+            textNode.parentNode.replaceChild(frag, textNode);
+        });
+    });
+})();
+</script>
 </body>
 </html>
